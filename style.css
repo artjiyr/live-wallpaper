@@ -1,0 +1,96 @@
+@font-face {
+    font-family: fonteAnime;
+    src: url(fontes/Qetod.ttf);
+    font-style: normal;
+}
+
+*{
+    margin: 0px;
+}
+
+body {
+    font-family: fonteAnime;
+    font-size: 16px;
+}
+
+header .logo img{
+    height: 40px;
+}
+
+header{
+    width: 1300px;
+    max-width: 90%;
+    margin: auto;
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows: 50px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+header nav ul li{
+    list-style-type: none;
+    margin-left: 60px;
+    font-size: 20px;
+    color: white;
+}
+
+header nav ul  li:hover {
+}
+
+.banner {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: -70px;
+}
+
+.banner .content {
+    text-align: center;
+    color: rgb(221, 248, 255);
+    filter: saturate(1);
+    text-shadow: 0 10px 50px rgb(162, 226, 249);
+}
+
+.banner .content .title {
+    font-size: 6em;
+    animation: animationBlur 2s linear infinite;
+}
+
+@keyframes animationBlur {
+    0%, 80% {
+        filter: blur(0);
+        transform: scale(1);
+    }90% {
+        filter: blur(6px);
+        transform: scale(1.01);
+    } 100% {
+        filter: blur(0);
+        transform: scale(1);
+    }
+}
+
+.banner .content .des {
+    text-align: left;
+    font-size: 1.7em;
+    rotate: -5deg;
+}
+
+.banner .bgVideo {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    filter: brightness(0.5);
+}
